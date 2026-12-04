@@ -1,5 +1,10 @@
 # COVID-19 Fake News Detection
 
+## Authors
+
+- Tara Johnson
+- Aliya Lakmana
+  
 ## Project Overview
 
 Fake news became a big problem during the COVID-19 pandemic because many people relied on social media for information about their health. For this project, we wanted to see how machine learning and deep learning models could help identify real and fake tweets.
